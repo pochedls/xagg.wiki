@@ -22,7 +22,7 @@ v20180701 – version
 0 – latest flag (not used)
 ```
 
-This then indexes data that is located in the LLNL-ESGF CMIP6 project space, following the CMIP6 Data Reference Syntax (DRS, described [here]()) and following the directory path:
+This then indexes data that is located in the LLNL-ESGF CMIP6 project space, following the CMIP6 Data Reference Syntax (DRS, described [here](http://goo.gl/v1drZl)) and following the directory path:
 
 ```
 ../CMIP6/CMIP/NOAA-GFDL/GFDL-CM4/historical/r1i1p1f1/Amon/zg/gr1/v20180701
