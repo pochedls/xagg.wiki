@@ -28,8 +28,9 @@ This then indexes data that is located in the LLNL-ESGF CMIP6 project space, fol
 ../CMIP6/CMIP/NOAA-GFDL/GFDL-CM4/historical/r1i1p1f1/Amon/zg/gr1/v20180701
 ```
 
-The netcdf file is named:
+The netcdf files that the XML spans are named:
 
 ```
-zg_Amon_GFDL-CM4_historical_r1i1p1f1_gr1_185001-194912.nc  zg_Amon_GFDL-CM4_historical_r1i1p1f1_gr1_195001-201412.nc
+zg_Amon_GFDL-CM4_historical_r1i1p1f1_gr1_185001-194912.nc
+zg_Amon_GFDL-CM4_historical_r1i1p1f1_gr1_195001-201412.nc
 ```
